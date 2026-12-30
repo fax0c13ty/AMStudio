@@ -1,0 +1,24 @@
+# CMake, Ninja and local deployment bundles
+/build/
+/build-*/
+/cmake-build-*/
+/CMakeUserPresets.json
+/CMakeCache.txt
+/CMakeFiles/
+/compile_commands.json
+/Testing/
+
+# Per-user editor settings
+.qtcreator/
+*.user
+*.user.*
+.idea/
+.vscode/
+
+# Local tools, configuration and macOS metadata
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+._*
